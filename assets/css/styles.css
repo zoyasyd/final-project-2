@@ -26,6 +26,28 @@
 	top: 50px;
 	width: 500px;
 	max-width: 100%;
+	pointer-events: none;
+}
+
+.menu-face-hover {
+    position: absolute;
+    z-index: 3;
+    top: 150px;
+    left: 50%;
+    width: 100px;
+    height: 100px;
+    transform: translateX(-50%);
+}
+
+.menu-face-hover:hover + .menu-face {
+	content: url("../img/face-sleep.png");
+}
+
+.vanity {
+	z-index: 1;
+	top: 30px;
+	width: 430px;
+	max-width: 86%;
 }
 
 .scene-face {
@@ -39,24 +61,24 @@
 	transform: translateX(-50%);
 }
 
-.vanity {
-	z-index: 1;
-	top: 30px;
-	width: 430px;
-	max-width: 86%;
-}
+
 
 .button-link {
 	position: absolute;
 	z-index: 3;
+	display: block;
 	left: 50%;
 	bottom: 50px;
+	width: 100px;
 	transform: translateX(-50%);
+	cursor: pointer;
 }
 
-.menu-face:hover {
-	content: url("../img/face-sleep.png");
+.button-link img {
+	display: block;
+	width: 100%;
 }
+
 
 	.face
 	{
@@ -70,11 +92,17 @@
 	{
 	position: absolute;
 	z-index: 3;
-	left: 80px;
-	bottom: 135px;
+	left: 30px;
+	bottom: 65px;
 	width: 150px;
 	max-width: 100%;
 	height: auto;
+	}
+	
+	.item:hover
+	{
+		transform: rotate(10deg) translateY(-10px);
+		transform-origin: center;
 	}
 
 		.brush-link
@@ -95,16 +123,13 @@
 		transform-origin: center;
 		}
 
-		.brush-link:hover, .brush
+		.brush-link:hover .brush
 		{
-		transform: rotate(90deg) translateY(-10px);
+		transform: rotate(80deg) translateY(-8px);
 		transform-origin: center;
 	}
 
-	.item:hover
-	{
-		transform: translateY(-7px); 
-	}
+	
 
 	.button
 	{
