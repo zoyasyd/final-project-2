@@ -77,6 +77,35 @@
 	height: auto;
 	}
 
+		.brush-link
+	{
+	position: absolute;
+	z-index: 3;
+		left: 90px;
+		bottom: 80px;
+		width: 150px;
+	max-width: 100%;
+	}
+
+		.brush
+	{
+		width: 100%;
+		height: auto;
+		transform: rotate(90deg);
+		transform-origin: center;
+		}
+
+		.brush-link:hover, .brush
+		{
+		transform: rotate(90deg) translateY(-10px);
+		transform-origin: center;
+	}
+
+	.item:hover
+	{
+		transform: translateY(-7px); 
+	}
+
 	.button
 	{
 		width: 100px;
