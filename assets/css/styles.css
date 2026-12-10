@@ -3,15 +3,56 @@
 * {
 	font-family: Arial;
 
-	.menu-face
-	{
-		width: 500px;
+}
+
+.menu-scene {
+	position: relative;
+	width: 500px;
+	max-width: 100%;
+	height: 650px;
+	margin: 40px auto 0;
+}
+
+.menu-face,
+.vanity {
+	position: absolute;
+	left: 50%;
+	height: auto;
+	transform: translateX(-50%);
+}
+
+.menu-face {
+	z-index: 2;
+	top: 50px;
+	width: 500px;
+	max-width: 100%;
+}
+
+.scene-face {
+	position: absolute;
+	z-index: 2;
+	left: 50%;
+	top: 50px;
+	width: 500px;
 	max-width: 100%;
 	height: auto;
-	margin-top: 170px; 
-	}
+	transform: translateX(-50%);
+}
 
-	}
+.vanity {
+	z-index: 1;
+	top: 30px;
+	width: 430px;
+	max-width: 86%;
+}
+
+.button-link {
+	position: absolute;
+	z-index: 3;
+	left: 50%;
+	bottom: 50px;
+	transform: translateX(-50%);
+}
 
 .menu-face:hover {
 	content: url("../img/face-sleep.png");
@@ -27,11 +68,13 @@
 
 	.item
 	{
-		width: 200px;
+	position: absolute;
+	z-index: 3;
+	left: 80px;
+	bottom: 135px;
+	width: 150px;
 	max-width: 100%;
 	height: auto;
-	margin-bottom: 50px; 
-	margin-right: 700px;   
 	}
 
 	.button
