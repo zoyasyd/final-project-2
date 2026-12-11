@@ -32,16 +32,18 @@
 .menu-face-hover {
     position: absolute;
     z-index: 3;
-    top: 150px;
+    top: 200px;
     left: 50%;
     width: 100px;
-    height: 100px;
+    height: 200px;
     transform: translateX(-50%);
 }
 
 .menu-face-hover:hover + .menu-face {
 	content: url("../img/face-sleep.png");
 }
+
+
 
 .vanity {
 	z-index: 1;
@@ -126,6 +128,60 @@
 		.brush-link:hover .brush
 		{
 		transform: rotate(80deg) translateY(-8px);
+		transform-origin: center;
+	}
+
+		.eye-brush
+	{
+	position: absolute;
+	z-index: 3;
+	left: 202px;
+	bottom: 260px;
+	width: 150px;
+	max-width: 100%;
+	height: auto;
+	transform: rotate(5deg); 
+	}
+	
+	.eye-brush:hover
+	{
+		transform: rotate(10deg) translateY(-10px);
+		transform-origin: center;
+	}
+
+	.mascara-applicator
+	{
+	position: absolute;
+	z-index: 3;
+	left: 260px;
+	bottom: 320px;
+	width: 150px;
+	max-width: 100%;
+	height: auto;
+	transform: rotate(-100deg);
+	}
+	
+	.mascara-applicator:hover
+	{
+		transform: translateY(-10px) rotate(-90deg);
+		transform-origin: center;
+	}
+
+	.blush-brush
+	{
+	position: absolute;
+	z-index: 3;
+	left: 260px;
+	bottom: 300px;
+	width: 150px;
+	max-width: 100%;
+	height: auto;
+	transform: rotate(-90deg);
+	}
+	
+	.blush-brush:hover
+	{
+		transform: translateY(-10px) rotate(-85deg);
 		transform-origin: center;
 	}
 
