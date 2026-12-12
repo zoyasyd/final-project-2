@@ -260,6 +260,14 @@
 		transform: translateY(-20px) rotate(5deg);
 		transform-origin: center;
 	}
+
+	.dress-up
+	{
+		position: absolute;
+	left: 50%;
+	height: 800px;
+	transform: translateX(-50%);
+	}
 	
 
 	.button
