@@ -44,6 +44,7 @@
 	max-width: 100%;
 	pointer-events: none;
 	transition: transform 180ms ease-in-out;
+	filter: drop-shadow(4px 6px 5px rgba(255, 225, 244, 0.6));
 }
 
 .menu-face-hover {
@@ -54,11 +55,13 @@
     width: 100px;
     height: 200px;
     transform: translateX(-50%);
+	filter: drop-shadow(4px 6px 5px rgba(255, 225, 244, 0.6));
 }
 
 .menu-face-hover:hover + .menu-face {
 	content: url("../img/face-sleep.png");
 	transform: translateX(-50%) scale(1.02);
+	filter: drop-shadow(4px 6px 5px rgba(255, 225, 244, 0.6));
 }
 
 
@@ -80,6 +83,7 @@
 	height: auto;
 	transform: translateX(-50%);
 	transition: transform 180ms ease-in-out;
+	filter: drop-shadow(4px 6px 5px rgba(255, 225, 244, 0.6));
 }
 
 .scene-face-hover {
@@ -90,30 +94,12 @@
     width: 100px;
     height: 200px;
     transform: translateX(-50%);
+	filter: drop-shadow(4px 6px 5px rgba(255, 225, 244, 0.6));
 }
 
 .scene-face-hover:hover + .headband-face {
 	content: url("../img/face-headband-l-close.png");
 	transform: translateX(-50%) scale(1.02);
-}
-
-
-
-
-.button-link {
-	position: absolute;
-	z-index: 3;
-	display: block;
-	left: 50%;
-	bottom: 50px;
-	width: 100px;
-	transform: translateX(-50%);
-	cursor: pointer;
-}
-
-.button-link img {
-	display: block;
-	width: 100%;
 }
 
 
@@ -277,7 +263,189 @@
 	height: auto;
 	}
 
+	.button-link {
+	position: absolute;
+	z-index: 3;
+	display: block;
+	left: 50%;
+	bottom: 50px;
+	width: 100px;
+	transform: translateX(-50%);
+	cursor: pointer;
+}
+
+.button-link img {
+	display: block;
+	width: 100%;
+}
+
 	.button:hover
+	{
+		transform: translateY(-5px); 
+	}
+
+	.button-dress-up-link {
+	position: absolute;
+	z-index: 3;
+	display: block;
+	left: 110%;
+	bottom: -145px;
+	width: 100px;
+	transform: translateX(-50%);
+	cursor: pointer;
+}
+
+.button-dress-up-link img {
+	display: block;
+	width: 100%;
+}
+
+.green-heart-link{
+	position: absolute;
+	z-index: 5;
+	display: block;
+	left: 50%;
+	bottom: -150px;
+	width: 100px;
+	transform: translateX(-50%);
+	cursor: pointer;
+
+}
+.green-heart{
+
+	width: 100px;
+	max-width: 200%;
+	height: auto;
+}
+
+.green-heart:hover
+	{
+		transform: translateY(-11px); 
+	}
+
+	.green-dress {
+	position: absolute;
+    z-index: 2;
+    top: 120px;
+    left: 50%;
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    transform: translateX(-50%);
+    transition: transform 180ms ease-in-out;
+	filter: drop-shadow(4px 6px 5px rgba(100, 61, 85, 0.6));
+}
+
+ .green-dress:hover {
+	transform: translateX(-50%) scale(1.02);
+}
+
+.brown-heart{
+
+	width: 100px;
+	max-width: 200%;
+	height: auto;
+}
+
+.brown-heart:hover
+	{
+		transform: translateY(-11px); 
+	}
+
+	.brown-heart-link{
+	position: absolute;
+	z-index: 5;
+	display: block;
+	left: 75%;
+	bottom: -150px;
+	width: 100px;
+	transform: translateX(-50%);
+	cursor: pointer;
+
+}
+
+.brown-dress {
+	position: absolute;
+    z-index: 2;
+    top: 120px;
+    left: 50%;
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    transform: translateX(-50%);
+    transition: transform 180ms ease-in-out;
+	filter: drop-shadow(4px 6px 5px rgba(100, 61, 85, 0.6));
+}
+
+ .brown-dress:hover {
+	transform: translateX(-50%) scale(1.02);
+ }
+
+.black-heart-link{
+	position: absolute;
+	z-index: 5;
+	display: block;
+	left: 25%;
+	bottom: -150px;
+	width: 100px;
+	transform: translateX(-50%);
+	cursor: pointer;
+
+}
+
+.black-heart{
+
+	width: 100px;
+	max-width: 200%;
+	height: auto;
+}
+
+.black-heart:hover
+	{
+		transform: translateY(-11px); 
+	}
+
+	.black-dress {
+	position: absolute;
+    z-index: 2;
+    top: 120px;
+    left: 50%;
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    transform: translateX(-50%);
+    transition: transform 180ms ease-in-out;
+	filter: drop-shadow(4px 6px 5px rgba(100, 61, 85, 0.6));
+}
+
+ .black-dress:hover {
+	transform: translateX(-50%) scale(1.02);
+}
+
+.restart
+	{
+		width: 100px;
+	max-width: 100%;
+	height: auto;
+	}
+
+	.home-link {
+	position: absolute;
+	z-index: 3;
+	display: block;
+	left: 50%;
+	bottom: -100px;
+	width: 100px;
+	transform: translateX(-50%);
+	cursor: pointer;
+}
+
+.home-link img {
+	display: block;
+	width: 100%;
+}
+
+	.restart:hover
 	{
 		transform: translateY(-5px); 
 	}
